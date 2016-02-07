@@ -1,0 +1,3 @@
+Welcome to the cccitygen wiki!
+
+ComputerCraft Procedural City Generation Framework is a set of OOP libraries for (as the name suggests) procedural city generation in Minecraft (using [ComputerCraft](computercraft.info)'s [command computers](http://www.computercraft.info/wiki/Command_Computer)). CCCG mirrors the hierarchy of real world cities in OOP and uses generalized classes to reconstruct them in Minecraft worlds, procedurally.
